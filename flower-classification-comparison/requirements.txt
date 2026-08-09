@@ -1,7 +1,0 @@
-tensorflow>=2.15
-tensorflow-datasets
-opencv-python
-scikit-learn
-numpy
-matplotlib
-pandas
