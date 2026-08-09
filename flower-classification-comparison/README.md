@@ -32,7 +32,7 @@ Rather than treating k-NN, MLP, and CNN as separate coursework exercises, this p
 | k-NN | 43.0% | 0.43 | N/A (lazy learner) | 2.19 ms |
 | MLP | 58.9% | ~0.58 | 55.6 s | 0.67 ms |
 | CNN | 71.0% | 0.70 | 1,127.6 s (~19 min) | 82.0 ms |
-| MobileNetV2 (Transfer Learning) | *TBD — run notebook 4* | *TBD* | *TBD* | *TBD* |
+| MobileNetV2 (Transfer Learning) | 92.0% | 0.90 | 2008.65 s | 0.028ms |
 
 ## Key findings
 
@@ -45,7 +45,6 @@ Rather than treating k-NN, MLP, and CNN as separate coursework exercises, this p
 
 - No k-fold cross-validation; single train/val/test split may not fully capture variance
 - Class imbalance (739 vs. 510 images) not addressed via class weighting or resampling
-- Notebook 4 (MobileNetV2 transfer learning) is written but not yet executed — run it and update the results table/chart with real numbers
 - CNN and MobileNetV2 both trained only 10 epochs per stage with no learning-rate scheduling
 
 ## Repository structure
